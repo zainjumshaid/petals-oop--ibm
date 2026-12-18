@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore events — Petal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css"><script src="/js/script.js" defer></script>
+</head>
+<body data-page="events">
+  <header class="site-header"><nav class="nav shell" aria-label="Main navigation"><a class="brand" href="/"><span class="brand-mark">✿</span> petal<span class="brand-dot">.</span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><div class="nav-links"><a href="/">Home</a><a class="active" href="/events">Explore events</a><a href="/my-bookings">My bookings</a><a class="nav-cta" href="/events">Find your next moment <span>↗</span></a></div></nav></header>
+  <main class="shell page-main">
+    <section class="page-intro"><span class="eyebrow">A CALENDAR FULL OF POSSIBILITIES</span><h1>Find your <em>kind of fun.</em></h1><p>Big nights, bright ideas, new skills. Your next favourite thing is just around the corner.</p></section>
+    <section class="filter-panel" aria-label="Search and filter events"><label class="search-box"><span>⌕</span><input id="event-search" type="search" placeholder="Search events by name…" autocomplete="off"><kbd>↵</kbd></label><label class="select-box"><span class="sr-only">Filter by category</span><select id="category-filter"><option value="">All categories</option></select><span class="select-chevron">⌄</span></label><button class="button button-primary filter-button" id="clear-filters">Clear filters</button></section>
+    <div class="results-line"><span id="result-count">Loading events…</span><span class="results-decoration">✿ GOOD TIMES AHEAD</span></div>
+    <section class="event-grid event-grid-wide" id="all-events" aria-live="polite"></section>
+  </main>
+  <dialog class="details-dialog" id="event-dialog"><button class="dialog-close" aria-label="Close details">×</button><div id="dialog-content"></div></dialog>
+  <footer class="site-footer"><div class="shell footer-inner"><a class="brand" href="/"><span class="brand-mark">✿</span> petal<span class="brand-dot">.</span></a><span>Made for moments that matter.</span><span>© 2027 Petal Events</span></div></footer>
+</body>
+</html>

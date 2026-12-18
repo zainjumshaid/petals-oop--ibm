@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book your seats — Petal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css"><script src="/js/script.js" defer></script>
+</head>
+<body data-page="booking">
+  <header class="site-header"><nav class="nav shell" aria-label="Main navigation"><a class="brand" href="/"><span class="brand-mark">✿</span> petal<span class="brand-dot">.</span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><div class="nav-links"><a href="/">Home</a><a href="/events">Explore events</a><a href="/my-bookings">My bookings</a><a class="nav-cta" href="/events">Find your next moment <span>↗</span></a></div></nav></header>
+  <main class="shell page-main booking-page"><div class="breadcrumb"><a href="/events">← Back to events</a><span> / </span><span>Reserve your seats</span></div>
+    <section class="page-intro booking-intro"><span class="eyebrow">ONE LITTLE YES AWAY</span><h1>Make it <em>official.</em></h1><p>Your people, your plans. Let's get those seats saved.</p></section>
+    <div class="booking-layout"><section class="booking-event-card" id="booking-event"><div class="loading-card">Loading event details…</div></section>
+      <section class="booking-form-card"><div class="form-heading"><span class="eyebrow">YOUR DETAILS</span><h2>Who's coming along?</h2><p>All set? We’ll save your booking right here.</p></div>
+        <form id="booking-form" novalidate><input type="hidden" id="booking-event-id"><label class="field-label" for="customer-name">Full name</label><input class="form-input" id="customer-name" name="name" type="text" placeholder="e.g. Jamie Rose" required minlength="2" autocomplete="name"><small class="field-error" data-error="name"></small>
+          <label class="field-label" for="customer-email">Email address</label><input class="form-input" id="customer-email" name="email" type="email" placeholder="you@example.com" required autocomplete="email"><small class="field-error" data-error="email"></small>
+          <label class="field-label" for="customer-phone">Phone number</label><input class="form-input" id="customer-phone" name="phone" type="tel" placeholder="+1 555 123 4567" required autocomplete="tel"><small class="field-error" data-error="phone"></small>
+          <label class="field-label" for="ticket-count">Number of tickets</label><div class="quantity-wrap"><button type="button" class="quantity-button" data-step="-1" aria-label="Remove one ticket">−</button><input id="ticket-count" name="tickets" type="number" value="1" min="1" max="10" required><button type="button" class="quantity-button" data-step="1" aria-label="Add one ticket">+</button></div><small class="field-error" data-error="tickets"></small>
+          <div class="price-summary"><span>Price per ticket</span><strong id="unit-price">—</strong><span>Tickets</span><strong id="summary-count">1</strong><span class="total-label">Total</span><strong class="total-price" id="total-price">—</strong></div>
+          <p class="demo-note"><span>♡</span> This student project records a demo booking only. No real payment is taken.</p><button class="button button-primary submit-booking" type="submit">Confirm my booking <span>→</span></button><div class="form-message" id="booking-message" role="status" aria-live="polite"></div>
+        </form>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner"><a class="brand" href="/"><span class="brand-mark">✿</span> petal<span class="brand-dot">.</span></a><span>Made for moments that matter.</span><span>© 2027 Petal Events</span></div></footer>
+</body>
+</html>
